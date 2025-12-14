@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/frontend task/">
+    <File Path="FrontEndTask.html" />
+  </Folder>
+  <Project Path="BikeStore/BikeStore.csproj" />
+</Solution>

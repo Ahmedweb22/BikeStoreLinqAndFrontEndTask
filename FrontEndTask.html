@@ -1,0 +1,85 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Form Example</title>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <legend>User Information</legend>
+            <label>
+                Username:
+                <input type="text" name="username">
+            </label>
+            <br>
+            <br>
+            <label>
+                Email:
+                <input type="email" name="email">
+            </label>
+            <br><br>
+
+            <label>
+                Password:
+                <input type="password" name="password">
+            </label>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Contact Information</legend>
+
+            <label>
+                Phone:
+                <input type="tel" name="phone">
+            </label>
+            <br><br>
+
+            <label>
+                Message:
+                <br>
+                <textarea name="message" rows="5" cols="40"></textarea>
+            </label>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Subscription</legend>
+
+            <label>
+                Subscribe to newsletter:
+                <input type="checkbox" name="subscribe1">
+            </label>
+            <br>
+
+            <label>
+                Subscribe to newsletter:
+                <input type="checkbox" name="subscribe2">
+            </label>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Preferred Language</legend>
+            <label>
+                Select your preferred language:
+                <select name="language">
+                    <option>English</option>
+                    <option>Spanish</option>
+                    <option>French</option>
+                    <option>German</option>
+                </select>
+            </label>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Feedback</legend>
+            <label>
+                Rate our service:
+                <input type="range" min="0" max="10">
+            </label>
+        </fieldset>
+        <br>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>
